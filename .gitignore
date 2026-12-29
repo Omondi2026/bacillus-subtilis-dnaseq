@@ -1,0 +1,55 @@
+# Nextflow
+.nextflow/
+.nextflow.log*
+work/
+
+# Sequencing data
+*.sra
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignment files
+*.bam
+*.bai
+*.cram
+*.crai
+
+# Reference genome
+*.fa
+*.fasta
+*.fna
+*.fa.gz
+*.fasta.gz
+*.fna.gz
+*.fai
+*.amb
+*.ann
+*.bwt
+*.pac
+*.sa
+
+# Variant files
+*.bcf
+*.vcf.gz
+*.tbi
+*.csi
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Generated reference indexes
+results/reference_index/
+
+# Large intermediate annotation output
+results/variants_filtered/consequence_counts.txt
+
+# Large detailed variant tables
+results/variants_filtered/all_variant_quality.tsv
+results/variants_filtered/variant_consequences.tsv

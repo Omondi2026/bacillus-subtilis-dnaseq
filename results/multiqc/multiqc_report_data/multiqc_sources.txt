@@ -1,0 +1,4 @@
+Module	Section	Sample Name	Source
+fastp	all_sections	SRR8560781	/home/ponds/bioinformatics/nextflow_projects/DNA_SEQ/work/f7/a25ec9c9cdbfa9a2494a4d58bca97c/SRR8560781.fastp.json
+FastQC	all_sections	SRR8560781_R2	/home/ponds/bioinformatics/nextflow_projects/DNA_SEQ/work/f7/a25ec9c9cdbfa9a2494a4d58bca97c/SRR8560781_R2.trimmed_fastqc.zip
+FastQC	all_sections	SRR8560781_R1	/home/ponds/bioinformatics/nextflow_projects/DNA_SEQ/work/f7/a25ec9c9cdbfa9a2494a4d58bca97c/SRR8560781_R1.trimmed_fastqc.zip

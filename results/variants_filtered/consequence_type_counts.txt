@@ -1,0 +1,11 @@
+synonymous 174051
+missense 50842
+stop_gained 329
+stop_retained 219
+start_lost 88
+frameshift 66
+stop_lost 62
+inframe_insertion 51
+inframe_deletion 27
+start_retained 5
+coding_sequence 1
